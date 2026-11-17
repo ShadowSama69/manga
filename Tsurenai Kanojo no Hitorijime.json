@@ -413,6 +413,14 @@
         "Shadow Sama Scans": "/proxy/api/imgchest/chapter/a846286gwyx"
       }
     },
+    "63": {
+      "title": "First Steps on a New Journey",
+      "volume": "",
+      "last_updated": "1794933936",
+      "groups": {
+        "Shadow Sama Scans": "/proxy/api/imgchest/chapter/ljyqndjkoy2"
+      }
+    },
     "3.1": {
       "title": "Like (Part 1)",
       "volume": "1",
@@ -500,6 +508,7 @@
       "groups": {
         "": "/proxy/api/imgchest/chapter/qb4zegno54j"
       }
-    }
+    },
+    "error": true
   }
 }
